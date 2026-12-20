@@ -1,0 +1,1 @@
+"""Meevi landing backend package."""

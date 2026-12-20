@@ -1,0 +1,466 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Meevi — Telegram-бот с ИИ для мероприятий</title>
+  <meta name="description" content="Meevi отвечает на вопросы участников форумов, конференций и корпоративных событий в Telegram 24/7 — по вашей программе и FAQ. Сложные вопросы передаёт организатору.">
+  <meta name="theme-color" content="#1F47F5">
+  <link rel="canonical" href="https://meevi-landing.onrender.com/">
+  <link rel="alternate" hreflang="ru" href="https://meevi-landing.onrender.com/">
+  <link rel="alternate" hreflang="en" href="https://meevi-landing.onrender.com/en/">
+  <link rel="alternate" hreflang="x-default" href="https://meevi-landing.onrender.com/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Meevi">
+  <meta property="og:title" content="Meevi — Telegram-бот, который отвечает участникам вместо вас">
+  <meta property="og:description" content="Ответы 24/7 по программе и FAQ мероприятия. Сложное — организатору.">
+  <meta property="og:url" content="https://meevi-landing.onrender.com/">
+  <meta property="og:image" content="https://meevi-landing.onrender.com/assets/img/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Meevi — Telegram-бот с ИИ для мероприятий">
+  <meta property="og:locale" content="ru_RU">
+  <meta property="og:locale:alternate" content="en_US">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Meevi — Telegram-бот, который отвечает участникам вместо вас">
+  <meta name="twitter:description" content="Ответы 24/7 по программе и FAQ мероприятия. Сложное — организатору.">
+  <meta name="twitter:image" content="https://meevi-landing.onrender.com/assets/img/og-image.png">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="/favicon.ico" sizes="32x32">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+  <link rel="preload" href="/assets/fonts/unbounded-cyrillic.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/assets/fonts/unbounded-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/assets/fonts/onest-cyrillic.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/assets/fonts/onest-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/assets/css/styles.css">
+  <script src="/assets/js/app.js" defer></script>
+</head>
+<body class="page-home">
+  <a class="skip-link" href="#main">Перейти к содержанию</a>
+  <header class="site-header" id="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="/" aria-label="Meevi — на главную"><svg class="brand-mark brand-mark--header" width="40" height="40" viewBox="0 0 40 40" fill="none" aria-hidden="true" focusable="false">
+  <rect width="40" height="40" rx="13" fill="#FFDD57"/>
+  <path d="M10.5 17.2c0-5 3.7-8.7 8.6-8.7h2.4c4.9 0 8.5 3.6 8.5 8.6v2.1c0 4.9-3.7 8.6-8.5 8.6h-3.2l-5 3.6c-.9.7-2.2 0-2.2-1.2v-3.4c-.4-1.3-.6-2.7-.6-4.1v-5.5Z" fill="#1F47F5"/>
+  <circle cx="16.6" cy="18.8" r="1.9" fill="#fff"/>
+  <circle cx="23.6" cy="18.8" r="1.9" fill="#fff"/>
+  <circle cx="30.7" cy="10.2" r="4.3" fill="#FF6B3D" stroke="#FFDD57" stroke-width="2"/>
+</svg><span class="brand-word">meevi</span></a>
+      <nav class="nav-desktop" aria-label="Основная навигация"><a class="nav-link" href="#features">Возможности</a><a class="nav-link" href="#how">Как работает</a><a class="nav-link" href="#case">Кейс</a><a class="nav-link" href="#pricing">Тарифы</a><a class="nav-link" href="#faq">Вопросы</a></nav>
+      <div class="header-actions">
+        <a class="lang-link" href="/en/" hreflang="en" lang="en" aria-label="Switch to English">EN</a>
+        <a class="btn btn--primary btn--sm header-cta" href="#apply">Оставить заявку</a>
+        <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="mobile-menu" aria-label="Открыть меню" data-open-label="Открыть меню" data-close-label="Закрыть меню">
+          <span class="menu-icon menu-icon--open"><svg class="icon icon--menu" width="32" height="32" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 9.5h22M5 16h15M5 22.5h20"/></svg></span>
+          <span class="menu-icon menu-icon--close"><svg class="icon icon--close" width="32" height="32" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M7.5 7.5l17 17M24.5 7.5l-17 17"/></svg></span>
+        </button>
+      </div>
+    </div>
+    <div class="mobile-menu" id="mobile-menu" hidden>
+      <nav class="mobile-nav" aria-label="Основная навигация"><a class="mobile-link" href="#features"><span class="mobile-link-num" aria-hidden="true">01</span>Возможности</a><a class="mobile-link" href="#how"><span class="mobile-link-num" aria-hidden="true">02</span>Как работает</a><a class="mobile-link" href="#case"><span class="mobile-link-num" aria-hidden="true">03</span>Кейс</a><a class="mobile-link" href="#pricing"><span class="mobile-link-num" aria-hidden="true">04</span>Тарифы</a><a class="mobile-link" href="#faq"><span class="mobile-link-num" aria-hidden="true">05</span>Вопросы</a></nav>
+      <a class="btn btn--primary btn--lg mobile-cta" href="#apply">Оставить заявку <svg class="icon icon--arrow" width="32" height="32" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 16h20M17.5 7.5 26 16l-8.5 8.5"/></svg></a>
+      <a class="lang-link lang-link--mobile" href="/en/" hreflang="en" lang="en">Switch to English</a>
+    </div>
+  </header>
+  <main id="main" tabindex="-1">
+    <section class="hero" id="top" aria-labelledby="hero-title">
+      <div class="hero-grid-bg" aria-hidden="true"></div>
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <p class="hero-badge"><span class="hero-badge-dot" aria-hidden="true"></span>Telegram-бот с ИИ для мероприятий</p>
+          <h1 class="hero-title" id="hero-title">Участники спрашивают.<br><span class="hero-title-accent">Meevi отвечает.</span></h1>
+          <p class="hero-sub">Meevi знает программу, площадку и FAQ вашего форума, конференции или корпоративного события. Отвечает участникам в Telegram 24/7 и передаёт вам только то, что действительно требует человека.</p>
+          <div class="hero-actions">
+            <a class="btn btn--primary btn--lg" href="#apply">Оставить заявку <svg class="icon icon--arrow" width="32" height="32" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 16h20M17.5 7.5 26 16l-8.5 8.5"/></svg></a>
+            <a class="btn btn--ghost btn--lg" href="#how">Как это работает</a>
+          </div>
+          <ul class="hero-points"><li><svg class="icon icon--check" width="32" height="32" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M6.5 17.2 13 23.5 25.8 8.8"/></svg><span>Ответы 24/7</span></li><li><svg class="icon icon--check" width="32" height="32" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M6.5 17.2 13 23.5 25.8 8.8"/></svg><span>Без установки приложения</span></li><li><svg class="icon icon--check" width="32" height="32" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M6.5 17.2 13 23.5 25.8 8.8"/></svg><span>Только ваши материалы</span></li></ul>
+          <p class="hero-proof"><span class="hero-proof-dot" aria-hidden="true"></span>Пилот во Владивостоке: около 40 участников, 90 запросов, без сбоев.</p>
+        </div>
+        <div class="hero-demo">
+          <div class="demo-stage">
+            <div class="demo-backdrop" aria-hidden="true"></div>
+            <div class="chat-card" id="chat-demo" data-config="{&quot;greeting&quot;:&quot;Привет! Я Meevi. Чем помочь?&quot;,&quot;script&quot;:[{&quot;from&quot;:&quot;user&quot;,&quot;text&quot;:&quot;Когда начинается регистрация?&quot;},{&quot;from&quot;:&quot;bot&quot;,&quot;text&quot;:&quot;С 9:00 в фойе, у стойки № 2. Бейдж понадобится для входа в залы.&quot;},{&quot;from&quot;:&quot;user&quot;,&quot;text&quot;:&quot;А кофе сегодня будет?&quot;},{&quot;from&quot;:&quot;bot&quot;,&quot;text&quot;:&quot;Да, кофе-брейк в 11:20 в холле. В 12:00 — пленарное заседание в зале «Главный».&quot;},{&quot;from&quot;:&quot;user&quot;,&quot;text&quot;:&quot;Хочу перенести мастер-класс на 16:00.&quot;},{&quot;from&quot;:&quot;bot&quot;,&quot;text&quot;:&quot;Это решает организатор. Передал вопрос Анне — она ответит в этом чате.&quot;,&quot;tag&quot;:&quot;Передано организатору&quot;}],&quot;quick&quot;:[{&quot;q&quot;:&quot;Где парковка?&quot;,&quot;keywords&quot;:[&quot;парков&quot;,&quot;машин&quot;,&quot;авто&quot;,&quot;parking&quot;,&quot;car&quot;],&quot;a&quot;:&quot;Парковка для участников — на въезде со стороны ул. Светланской. Скажите охране, что вы на форум, и назовите своё имя.&quot;},{&quot;q&quot;:&quot;Во сколько обед?&quot;,&quot;keywords&quot;:[&quot;обед&quot;,&quot;поесть&quot;,&quot;еда&quot;,&quot;lunch&quot;,&quot;food&quot;,&quot;dinner&quot;],&quot;a&quot;:&quot;Обед — с 13:30 до 14:30 в ресторане на втором этаже. Талон на обед лежит в вашем бейдже.&quot;},{&quot;q&quot;:&quot;Где зал «Главный»?&quot;,&quot;keywords&quot;:[&quot;зал&quot;,&quot;главн&quot;,&quot;сцена&quot;,&quot;hall&quot;,&quot;room&quot;,&quot;stage&quot;],&quot;a&quot;:&quot;Зал «Главный» — на первом этаже прямо за стойкой регистрации. Пленарное заседание начнётся в 12:00.&quot;},{&quot;q&quot;:&quot;Где взять бейдж?&quot;,&quot;keywords&quot;:[&quot;бейдж&quot;,&quot;регистрац&quot;,&quot;badge&quot;,&quot;check-in&quot;,&quot;checkin&quot;],&quot;a&quot;:&quot;Бейдж выдают на стойке регистрации в фойе с 9:00. Назовите имя и компанию — мы найдём вашу заявку.&quot;},{&quot;q&quot;:&quot;Будет ли запись выступлений?&quot;,&quot;keywords&quot;:[&quot;запис&quot;,&quot;видео&quot;,&quot;трансляц&quot;,&quot;recording&quot;,&quot;video&quot;,&quot;stream&quot;],&quot;a&quot;:&quot;Да, записи пленарных выступлений пришлём участникам после форума. Ссылку опубликуем в этом боте.&quot;}],&quot;fallback&quot;:&quot;В демо я отвечаю на несколько частых вопросов. На вашем мероприятии я буду знать всю программу и FAQ. Попробуйте: «Где парковка?», «Во сколько обед?», «Где зал?»&quot;,&quot;typing&quot;:&quot;Meevi печатает&quot;}">
+              <div class="chat-head">
+                <span class="chat-avatar"><svg class="brand-mark brand-mark--sm" width="40" height="40" viewBox="0 0 40 40" fill="none" aria-hidden="true" focusable="false">
+  <rect width="40" height="40" rx="13" fill="#FFDD57"/>
+  <path d="M10.5 17.2c0-5 3.7-8.7 8.6-8.7h2.4c4.9 0 8.5 3.6 8.5 8.6v2.1c0 4.9-3.7 8.6-8.5 8.6h-3.2l-5 3.6c-.9.7-2.2 0-2.2-1.2v-3.4c-.4-1.3-.6-2.7-.6-4.1v-5.5Z" fill="#1F47F5"/>
+  <circle cx="16.6" cy="18.8" r="1.9" fill="#fff"/>
+  <circle cx="23.6" cy="18.8" r="1.9" fill="#fff"/>
+  <circle cx="30.7" cy="10.2" r="4.3" fill="#FF6B3D" stroke="#FFDD57" stroke-width="2"/>
+</svg></span>
+                <span class="chat-who"><strong>Meevi</strong><span class="chat-status"><span class="online-dot" aria-hidden="true"></span>помощник мероприятия · онлайн</span></span>
+                <span class="chat-demo-tag">Демо</span>
+              </div>
+              <div class="chat-log" id="chat-log" role="log" aria-live="polite" aria-label="Демо-диалог участника с ботом Meevi" tabindex="0"><noscript><p class="chat-noscript">Включите JavaScript, чтобы пообщаться с интерактивным демо.</p></noscript></div>
+              <div class="chat-quick" id="chat-quick" hidden>
+                <span class="chat-quick-title">Спросите Meevi:</span>
+                <div class="chat-chips"><button class="chat-chip" type="button" data-q="0">Где парковка?</button><button class="chat-chip" type="button" data-q="1">Во сколько обед?</button><button class="chat-chip" type="button" data-q="2">Где зал «Главный»?</button></div>
+              </div>
+              <form class="chat-form" id="chat-form" novalidate>
+                <label class="sr-only" for="chat-input">Ваш вопрос боту Meevi</label>
+                <input class="chat-input" id="chat-input" name="question" type="text" placeholder="Напишите вопрос..." autocomplete="off" maxlength="300">
+                <button class="chat-send" type="submit" aria-label="Отправить вопрос"><svg class="icon icon--send" width="32" height="32" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M28.5 4 3.8 13.9l8.9 3.9 3.9 8.8L28.5 4Z"/><path d="M12.7 17.8 28.5 4"/><path d="M12.7 17.8 16.6 26.6 19.8 19.2" class="ic-accent"/></svg></button>
+              </form>
+            </div>
+          </div>
+          <template id="tpl-bot-avatar"><svg class="brand-mark brand-mark--sm" width="40" height="40" viewBox="0 0 40 40" fill="none" aria-hidden="true" focusable="false">
+  <rect width="40" height="40" rx="13" fill="#FFDD57"/>
+  <path d="M10.5 17.2c0-5 3.7-8.7 8.6-8.7h2.4c4.9 0 8.5 3.6 8.5 8.6v2.1c0 4.9-3.7 8.6-8.5 8.6h-3.2l-5 3.6c-.9.7-2.2 0-2.2-1.2v-3.4c-.4-1.3-.6-2.7-.6-4.1v-5.5Z" fill="#1F47F5"/>
+  <circle cx="16.6" cy="18.8" r="1.9" fill="#fff"/>
+  <circle cx="23.6" cy="18.8" r="1.9" fill="#fff"/>
+  <circle cx="30.7" cy="10.2" r="4.3" fill="#FF6B3D" stroke="#FFDD57" stroke-width="2"/>
+</svg></template>
+        </div>
+      </div>
+    </section>
+    <div class="ticker" aria-hidden="true">
+      <div class="ticker-track">
+        <div class="ticker-group"><span class="ticker-item">Ответы 24/7<svg class="icon icon--spark" width="32" height="32" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M14.5 3.5c1 6.8 4.5 10.3 11.3 11.3-6.8 1-10.3 4.5-11.3 11.3-1-6.8-4.5-10.3-11.3-11.3 6.8-1 10.3-4.5 11.3-11.3Z" class="ic-accent"/><path d="M25.2 21.8c.4 2.3 1.5 3.4 3.8 3.8-2.3.4-3.4 1.5-3.8 3.8-.4-2.3-1.5-3.4-3.8-3.8 2.3-.4 3.4-1.5 3.8-3.8Z" class="ic-fill"/></svg></span><span class="ticker-item">Программа и напоминания<svg class="icon icon--spark" width="32" height="32" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M14.5 3.5c1 6.8 4.5 10.3 11.3 11.3-6.8 1-10.3 4.5-11.3 11.3-1-6.8-4.5-10.3-11.3-11.3 6.8-1 10.3-4.5 11.3-11.3Z" class="ic-accent"/><path d="M25.2 21.8c.4 2.3 1.5 3.4 3.8 3.8-2.3.4-3.4 1.5-3.8 3.8-.4-2.3-1.5-3.4-3.8-3.8 2.3-.4 3.4-1.5 3.8-3.8Z" class="ic-fill"/></svg></span><span class="ticker-item">Рассылки участникам<svg class="icon icon--spark" width="32" height="32" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M14.5 3.5c1 6.8 4.5 10.3 11.3 11.3-6.8 1-10.3 4.5-11.3 11.3-1-6.8-4.5-10.3-11.3-11.3 6.8-1 10.3-4.5 11.3-11.3Z" class="ic-accent"/><path d="M25.2 21.8c.4 2.3 1.5 3.4 3.8 3.8-2.3.4-3.4 1.5-3.8 3.8-.4-2.3-1.5-3.4-3.8-3.8 2.3-.4 3.4-1.5 3.8-3.8Z" class="ic-fill"/></svg></span><span class="ticker-item">Статистика вопросов<svg class="icon icon--spark" width="32" height="32" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M14.5 3.5c1 6.8 4.5 10.3 11.3 11.3-6.8 1-10.3 4.5-11.3 11.3-1-6.8-4.5-10.3-11.3-11.3 6.8-1 10.3-4.5 11.3-11.3Z" class="ic-accent"/><path d="M25.2 21.8c.4 2.3 1.5 3.4 3.8 3.8-2.3.4-3.4 1.5-3.8 3.8-.4-2.3-1.5-3.4-3.8-3.8 2.3-.4 3.4-1.5 3.8-3.8Z" class="ic-fill"/></svg></span><span class="ticker-item">Сложное — организатору<svg class="icon icon--spark" width="32" height="32" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M14.5 3.5c1 6.8 4.5 10.3 11.3 11.3-6.8 1-10.3 4.5-11.3 11.3-1-6.8-4.5-10.3-11.3-11.3 6.8-1 10.3-4.5 11.3-11.3Z" class="ic-accent"/><path d="M25.2 21.8c.4 2.3 1.5 3.4 3.8 3.8-2.3.4-3.4 1.5-3.8 3.8-.4-2.3-1.5-3.4-3.8-3.8 2.3-.4 3.4-1.5 3.8-3.8Z" class="ic-fill"/></svg></span><span class="ticker-item">Только ваши знания<svg class="icon icon--spark" width="32" height="32" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M14.5 3.5c1 6.8 4.5 10.3 11.3 11.3-6.8 1-10.3 4.5-11.3 11.3-1-6.8-4.5-10.3-11.3-11.3 6.8-1 10.3-4.5 11.3-11.3Z" class="ic-accent"/><path d="M25.2 21.8c.4 2.3 1.5 3.4 3.8 3.8-2.3.4-3.4 1.5-3.8 3.8-.4-2.3-1.5-3.4-3.8-3.8 2.3-.4 3.4-1.5 3.8-3.8Z" class="ic-fill"/></svg></span></div>
+        <div class="ticker-group"><span class="ticker-item">Ответы 24/7<svg class="icon icon--spark" width="32" height="32" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M14.5 3.5c1 6.8 4.5 10.3 11.3 11.3-6.8 1-10.3 4.5-11.3 11.3-1-6.8-4.5-10.3-11.3-11.3 6.8-1 10.3-4.5 11.3-11.3Z" class="ic-accent"/><path d="M25.2 21.8c.4 2.3 1.5 3.4 3.8 3.8-2.3.4-3.4 1.5-3.8 3.8-.4-2.3-1.5-3.4-3.8-3.8 2.3-.4 3.4-1.5 3.8-3.8Z" class="ic-fill"/></svg></span><span class="ticker-item">Программа и напоминания<svg class="icon icon--spark" width="32" height="32" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M14.5 3.5c1 6.8 4.5 10.3 11.3 11.3-6.8 1-10.3 4.5-11.3 11.3-1-6.8-4.5-10.3-11.3-11.3 6.8-1 10.3-4.5 11.3-11.3Z" class="ic-accent"/><path d="M25.2 21.8c.4 2.3 1.5 3.4 3.8 3.8-2.3.4-3.4 1.5-3.8 3.8-.4-2.3-1.5-3.4-3.8-3.8 2.3-.4 3.4-1.5 3.8-3.8Z" class="ic-fill"/></svg></span><span class="ticker-item">Рассылки участникам<svg class="icon icon--spark" width="32" height="32" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M14.5 3.5c1 6.8 4.5 10.3 11.3 11.3-6.8 1-10.3 4.5-11.3 11.3-1-6.8-4.5-10.3-11.3-11.3 6.8-1 10.3-4.5 11.3-11.3Z" class="ic-accent"/><path d="M25.2 21.8c.4 2.3 1.5 3.4 3.8 3.8-2.3.4-3.4 1.5-3.8 3.8-.4-2.3-1.5-3.4-3.8-3.8 2.3-.4 3.4-1.5 3.8-3.8Z" class="ic-fill"/></svg></span><span class="ticker-item">Статистика вопросов<svg class="icon icon--spark" width="32" height="32" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M14.5 3.5c1 6.8 4.5 10.3 11.3 11.3-6.8 1-10.3 4.5-11.3 11.3-1-6.8-4.5-10.3-11.3-11.3 6.8-1 10.3-4.5 11.3-11.3Z" class="ic-accent"/><path d="M25.2 21.8c.4 2.3 1.5 3.4 3.8 3.8-2.3.4-3.4 1.5-3.8 3.8-.4-2.3-1.5-3.4-3.8-3.8 2.3-.4 3.4-1.5 3.8-3.8Z" class="ic-fill"/></svg></span><span class="ticker-item">Сложное — организатору<svg class="icon icon--spark" width="32" height="32" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M14.5 3.5c1 6.8 4.5 10.3 11.3 11.3-6.8 1-10.3 4.5-11.3 11.3-1-6.8-4.5-10.3-11.3-11.3 6.8-1 10.3-4.5 11.3-11.3Z" class="ic-accent"/><path d="M25.2 21.8c.4 2.3 1.5 3.4 3.8 3.8-2.3.4-3.4 1.5-3.8 3.8-.4-2.3-1.5-3.4-3.8-3.8 2.3-.4 3.4-1.5 3.8-3.8Z" class="ic-fill"/></svg></span><span class="ticker-item">Только ваши знания<svg class="icon icon--spark" width="32" height="32" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M14.5 3.5c1 6.8 4.5 10.3 11.3 11.3-6.8 1-10.3 4.5-11.3 11.3-1-6.8-4.5-10.3-11.3-11.3 6.8-1 10.3-4.5 11.3-11.3Z" class="ic-accent"/><path d="M25.2 21.8c.4 2.3 1.5 3.4 3.8 3.8-2.3.4-3.4 1.5-3.8 3.8-.4-2.3-1.5-3.4-3.8-3.8 2.3-.4 3.4-1.5 3.8-3.8Z" class="ic-fill"/></svg></span></div>
+      </div>
+    </div>
+    <section class="section problem" id="problem" aria-labelledby="problem-title">
+      <div class="container">
+        <div class="section-head section-head--split">
+          <div><p class="kicker">Проблема</p><h2 id="problem-title">Пока вы на сцене, чат не спит</h2></div>
+          <p class="section-lead">Участникам нужен ответ сейчас, а не после форума. Знакомо?</p>
+        </div>
+        <div class="problem-grid"><article class="problem-card problem-card--questions">
+        <div class="problem-visual"><div class="pv-bubbles"><span class="pv-bubble pv-bubble--1">Где регистрация?</span><span class="pv-bubble pv-bubble--2">Во сколько обед?</span><span class="pv-bubble pv-bubble--3">Где зал А?</span></div></div>
+        <h3 class="problem-title">Одни и те же вопросы</h3>
+        <p class="problem-text">Где регистрация, во сколько обед, как пройти в зал — вы отвечаете на это снова и снова.</p>
+      </article><article class="problem-card problem-card--inbox">
+        <div class="problem-visual"><div class="pv-inbox"><div class="pv-note"><span class="pv-note-dot" aria-hidden="true"></span><span class="pv-note-text">А обед во сколько?</span><span class="pv-note-time">сейчас</span></div><div class="pv-note"><span class="pv-note-dot" aria-hidden="true"></span><span class="pv-note-text">Где регистрация?</span><span class="pv-note-time">1 мин</span></div><div class="pv-note"><span class="pv-note-dot" aria-hidden="true"></span><span class="pv-note-text">Где зал А?</span><span class="pv-note-time">3 мин</span></div></div></div>
+        <h3 class="problem-title">Менеджеры тонут в переписке</h3>
+        <p class="problem-text">Вместо программы и площадки команда разбирает одинаковые сообщения в чатах и личке.</p>
+      </article><article class="problem-card problem-card--schedule">
+        <div class="problem-visual"><div class="pv-schedule">
+      <div class="pv-slot pv-slot--old"><span>Зал А · 14:00</span></div>
+      <div class="pv-arrow" aria-hidden="true"><svg class="icon icon--arrowDown" width="32" height="32" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M16 5v21M7.5 18.5 16 27l8.5-8.5"/></svg></div>
+      <div class="pv-slot pv-slot--new"><span>Зал Б · 15:30</span><span class="pv-tag">Изменение</span></div>
+    </div></div>
+        <h3 class="problem-title">Изменения узнают не все</h3>
+        <p class="problem-text">Перенесли секцию или поменяли время обеда — а часть участников всё равно придёт не туда.</p>
+      </article></div>
+      </div>
+    </section>
+    <section class="section how" id="how" aria-labelledby="how-title">
+      <div class="container">
+        <div class="section-head section-head--split">
+          <div><p class="kicker">Как это работает</p><h2 id="how-title">Четыре шага до спокойного мероприятия</h2></div>
+          <p class="section-lead">Meevi — не ещё один чат для участников, а помощник, который всегда знает актуальную программу.</p>
+        </div>
+        <ol class="steps"><li class="step step--docs">
+        <span class="step-num" aria-hidden="true">01</span>
+        <h3 class="step-title">Загружаете программу и FAQ</h3>
+        <p class="step-text">Присылаете расписание, схему площадки, правила и ответы на частые вопросы.</p>
+        <div class="step-visual"><div class="sv-docs"><span class="sv-doc sv-doc--1"><svg class="icon icon--doc" width="32" height="32" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M8 4h9.5l7 7v17H8V4Z"/><path d="M17.5 4v7h7" class="ic-accent"/><path d="M12.2 17h7.6M12.2 21.5h5.4"/></svg><span>Программа.pdf</span></span><span class="sv-doc sv-doc--2"><svg class="icon icon--doc" width="32" height="32" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M8 4h9.5l7 7v17H8V4Z"/><path d="M17.5 4v7h7" class="ic-accent"/><path d="M12.2 17h7.6M12.2 21.5h5.4"/></svg><span>FAQ.docx</span></span><span class="sv-doc sv-doc--3"><svg class="icon icon--doc" width="32" height="32" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M8 4h9.5l7 7v17H8V4Z"/><path d="M17.5 4v7h7" class="ic-accent"/><path d="M12.2 17h7.6M12.2 21.5h5.4"/></svg><span>Схема зала</span></span></div></div>
+      </li><li class="step step--bot">
+        <span class="step-num" aria-hidden="true">02</span>
+        <h3 class="step-title">Получаете бота</h3>
+        <p class="step-text">Meevi собирает базу знаний и подключается к вашему мероприятию в Telegram.</p>
+        <div class="step-visual"><div class="sv-bot"><svg class="brand-mark brand-mark--md" width="40" height="40" viewBox="0 0 40 40" fill="none" aria-hidden="true" focusable="false">
+  <rect width="40" height="40" rx="13" fill="#FFDD57"/>
+  <path d="M10.5 17.2c0-5 3.7-8.7 8.6-8.7h2.4c4.9 0 8.5 3.6 8.5 8.6v2.1c0 4.9-3.7 8.6-8.5 8.6h-3.2l-5 3.6c-.9.7-2.2 0-2.2-1.2v-3.4c-.4-1.3-.6-2.7-.6-4.1v-5.5Z" fill="#1F47F5"/>
+  <circle cx="16.6" cy="18.8" r="1.9" fill="#fff"/>
+  <circle cx="23.6" cy="18.8" r="1.9" fill="#fff"/>
+  <circle cx="30.7" cy="10.2" r="4.3" fill="#FF6B3D" stroke="#FFDD57" stroke-width="2"/>
+</svg><span class="sv-bot-text"><strong>Meevi</strong><span><i class="online-dot" aria-hidden="true"></i>на связи</span></span></div></div>
+      </li><li class="step step--ask">
+        <span class="step-num" aria-hidden="true">03</span>
+        <h3 class="step-title">Участники спрашивают</h3>
+        <p class="step-text">Бот отвечает в личных сообщениях и общем чате, опираясь только на ваши материалы.</p>
+        <div class="step-visual"><div class="sv-ask"><span class="sv-bubble sv-bubble--user">Когда автобус?</span><span class="sv-bubble sv-bubble--bot">В 18:30 от входа № 2.</span></div></div>
+      </li><li class="step step--handoff">
+        <span class="step-num" aria-hidden="true">04</span>
+        <h3 class="step-title">Сложное уходит организатору</h3>
+        <p class="step-text">Если вопрос не из базы или нужно решение человека, бот передаёт его команде.</p>
+        <div class="step-visual"><div class="sv-handoff"><svg class="icon icon--handoff" width="32" height="32" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4.5 9.5A4.5 4.5 0 0 1 9 5h5.5A4.5 4.5 0 0 1 19 9.5v.8a4.5 4.5 0 0 1-4.5 4.5H10l-3.5 2.7v-3A4.5 4.5 0 0 1 4.5 10.3v-.8Z"/><circle cx="9.2" cy="9.9" r="1.2" class="ic-fill"/><circle cx="13" cy="9.9" r="1.2" class="ic-fill"/><path d="M13 20.7a4.5 4.5 0 0 1 4.5-4.5h5A4.5 4.5 0 0 1 27 20.7v.8a4.5 4.5 0 0 1-1.8 3.6v2.7l-3.7-2.8h-4A4.5 4.5 0 0 1 13 21.5v-.8Z" class="ic-accent"/><circle cx="19" cy="20.8" r="1.2" class="ic-fill"/><circle cx="22.8" cy="20.8" r="1.2" class="ic-fill"/></svg><span><strong>Передано организатору</strong><small>Вопрос не из FAQ</small></span></div></div>
+      </li></ol>
+      </div>
+    </section>
+    <section class="section features" id="features" aria-labelledby="features-title">
+      <div class="container">
+        <div class="section-head section-head--split">
+          <div><p class="kicker">Возможности</p><h2 id="features-title">Всё, что нужно участнику, — в одном боте</h2></div>
+          <p class="section-lead">Meevi закрывает рутинные вопросы и оставляет вам живые диалоги.</p>
+        </div>
+        <div class="bento"><article class="feature feature--answers">
+        <div class="feature-head">
+          <span class="feature-icon"><svg class="icon icon--clock" width="32" height="32" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M27.5 15.2c0 6-4.8 10.8-10.9 10.8-1.8 0-3.6-.4-5.1-1.2L5 27.5l1.9-5.4A10.6 10.6 0 0 1 5.2 15.2C5.2 9.2 10 4.4 16.1 4.4s11.4 4.8 11.4 10.8Z"/><path d="M16.1 9.4v6l4.2 2.4"/><circle cx="16.1" cy="15.4" r="1.5" class="ic-fill"/></svg></span>
+          <h3 class="feature-title">Ответы 24/7</h3>
+        </div>
+        <p class="feature-text">Участник пишет в Telegram в любой момент — и сразу получает ответ по вашим материалам.</p>
+        <div class="feature-visual"><div class="fv-chat">
+        <div class="fv-bubble fv-bubble--user">Когда автобус?</div>
+        <div class="fv-bubble fv-bubble--bot">В 18:30 от входа № 2.<span class="fv-typing" aria-hidden="true"><i></i><i></i><i></i></span></div>
+      </div></div>
+      </article><article class="feature feature--schedule">
+        <div class="feature-head">
+          <span class="feature-icon"><svg class="icon icon--calendar" width="32" height="32" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="4.5" y="6.5" width="23" height="21" rx="5.5"/><path d="M10.5 3.5v6M21.5 3.5v6M4.5 12.5h23"/><rect x="9.8" y="16.5" width="5.2" height="5.2" rx="1.6" class="ic-accent"/><path d="M18.4 19.1h4.6"/></svg></span>
+          <h3 class="feature-title">Программа и напоминания</h3>
+        </div>
+        <p class="feature-text">Бот подскажет, что и где проходит, и напомнит о выбранных событиях.</p>
+        <div class="feature-visual"><div class="fv-schedule"><div class="fv-row"><span class="fv-time">10:00</span><span class="fv-event">Регистрация</span></div><div class="fv-row"><span class="fv-time">11:20</span><span class="fv-event">Кофе-брейк</span></div><div class="fv-row fv-row--active"><span class="fv-time">12:00</span><span class="fv-event">Пленарное заседание</span><span class="fv-remind"><svg class="icon icon--clock" width="32" height="32" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M27.5 15.2c0 6-4.8 10.8-10.9 10.8-1.8 0-3.6-.4-5.1-1.2L5 27.5l1.9-5.4A10.6 10.6 0 0 1 5.2 15.2C5.2 9.2 10 4.4 16.1 4.4s11.4 4.8 11.4 10.8Z"/><path d="M16.1 9.4v6l4.2 2.4"/><circle cx="16.1" cy="15.4" r="1.5" class="ic-fill"/></svg>Напомним</span></div></div></div>
+      </article><article class="feature feature--broadcast">
+        <div class="feature-head">
+          <span class="feature-icon"><svg class="icon icon--megaphone" width="32" height="32" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 13.2v4.6a2.6 2.6 0 0 0 2.6 2.6h3.6l9 5.2V5.4l-9 5.2H7.6A2.6 2.6 0 0 0 5 13.2Z" class="ic-accent"/><path d="M9.4 21l2 7h4.4l-1.8-6"/><path d="M24 11.8c1.8 2.4 1.8 5.8 0 8.2"/><path d="M27.3 8.8c2.9 3.7 2.9 9.4 0 13.1"/></svg></span>
+          <h3 class="feature-title">Рассылки участникам</h3>
+        </div>
+        <p class="feature-text">Отправляйте важные объявления всем сразу — без ручной рассылки по чатам.</p>
+        <div class="feature-visual"><div class="fv-broadcast">
+        <div class="fv-bc-top"><svg class="icon icon--megaphone" width="32" height="32" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 13.2v4.6a2.6 2.6 0 0 0 2.6 2.6h3.6l9 5.2V5.4l-9 5.2H7.6A2.6 2.6 0 0 0 5 13.2Z" class="ic-accent"/><path d="M9.4 21l2 7h4.4l-1.8-6"/><path d="M24 11.8c1.8 2.4 1.8 5.8 0 8.2"/><path d="M27.3 8.8c2.9 3.7 2.9 9.4 0 13.1"/></svg><span>Всем участникам</span></div>
+        <div class="fv-bc-msg">Регистрация переехала в фойе № 2.</div>
+        <div class="fv-bc-sent"><svg class="icon icon--check" width="32" height="32" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M6.5 17.2 13 23.5 25.8 8.8"/></svg><span>Отправлено</span></div>
+      </div></div>
+      </article><article class="feature feature--stats">
+        <div class="feature-head">
+          <span class="feature-icon"><svg class="icon icon--chart" width="32" height="32" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 26.5V5M5 26.5h22"/><rect x="8.8" y="17" width="4.6" height="7" rx="2"/><rect x="15.8" y="10" width="4.6" height="14" rx="2" class="ic-accent"/><rect x="22.8" y="14" width="4.6" height="10" rx="2"/></svg></span>
+          <h3 class="feature-title">Статистика вопросов</h3>
+        </div>
+        <p class="feature-text">Смотрите, о чём спрашивают чаще всего, и улучшайте программу и FAQ.</p>
+        <div class="feature-visual"><div class="fv-stats">
+        <span class="fv-stats-label">Пример отчёта</span>
+        <div class="fv-bars" role="img" aria-label="Пример отчёта"><div class="fv-bar-col"><span class="fv-bar-val">86%</span><span class="fv-bar fv-bar--blue fv-bar--h86"></span><span class="fv-bar-name">Программа</span></div><div class="fv-bar-col"><span class="fv-bar-val">62%</span><span class="fv-bar fv-bar--orange fv-bar--h62"></span><span class="fv-bar-name">Локация</span></div><div class="fv-bar-col"><span class="fv-bar-val">44%</span><span class="fv-bar fv-bar--yellow fv-bar--h44"></span><span class="fv-bar-name">Питание</span></div><div class="fv-bar-col"><span class="fv-bar-val">28%</span><span class="fv-bar fv-bar--mint fv-bar--h28"></span><span class="fv-bar-name">Другое</span></div></div>
+      </div></div>
+      </article><article class="feature feature--knowledge">
+        <div class="feature-head">
+          <span class="feature-icon"><svg class="icon icon--shield" width="32" height="32" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M16 3.5 26 7.2v8.2c0 6.2-4.1 10.6-10 12.9-5.9-2.3-10-6.7-10-12.9V7.2L16 3.5Z"/><path d="M11.3 15.8l3.4 3.4 6.2-6.6"/><circle cx="23.7" cy="8.3" r="2.4" class="ic-accent"/></svg></span>
+          <h3 class="feature-title">Только ваши знания</h3>
+        </div>
+        <p class="feature-text">Meevi отвечает по загруженным материалам и не выдумывает факты.</p>
+        <div class="feature-visual"><div class="fv-knowledge"><span class="fv-shield"><svg class="icon icon--shield" width="32" height="32" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M16 3.5 26 7.2v8.2c0 6.2-4.1 10.6-10 12.9-5.9-2.3-10-6.7-10-12.9V7.2L16 3.5Z"/><path d="M11.3 15.8l3.4 3.4 6.2-6.6"/><circle cx="23.7" cy="8.3" r="2.4" class="ic-accent"/></svg></span><div class="fv-chips"><span>Программа</span><span>FAQ</span><span>Правила</span><span>Схема</span></div></div></div>
+      </article><article class="feature feature--handoff">
+        <div class="feature-head">
+          <span class="feature-icon"><svg class="icon icon--handoff" width="32" height="32" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4.5 9.5A4.5 4.5 0 0 1 9 5h5.5A4.5 4.5 0 0 1 19 9.5v.8a4.5 4.5 0 0 1-4.5 4.5H10l-3.5 2.7v-3A4.5 4.5 0 0 1 4.5 10.3v-.8Z"/><circle cx="9.2" cy="9.9" r="1.2" class="ic-fill"/><circle cx="13" cy="9.9" r="1.2" class="ic-fill"/><path d="M13 20.7a4.5 4.5 0 0 1 4.5-4.5h5A4.5 4.5 0 0 1 27 20.7v.8a4.5 4.5 0 0 1-1.8 3.6v2.7l-3.7-2.8h-4A4.5 4.5 0 0 1 13 21.5v-.8Z" class="ic-accent"/><circle cx="19" cy="20.8" r="1.2" class="ic-fill"/><circle cx="22.8" cy="20.8" r="1.2" class="ic-fill"/></svg></span>
+          <h3 class="feature-title">Сложное — живому человеку</h3>
+        </div>
+        <p class="feature-text">Бот распознаёт вопросы, на которые не может ответить, и передаёт диалог организатору вместе с контекстом.</p>
+        <div class="feature-visual"><div class="fv-dialog">
+      <div class="fv-bubble fv-bubble--user">Можно перенести мой мастер-класс?</div>
+      <div class="fv-bubble fv-bubble--bot">Передал вопрос Анне. Она ответит вам здесь же.</div>
+      <span class="fv-handoff"><svg class="icon icon--handoff" width="32" height="32" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4.5 9.5A4.5 4.5 0 0 1 9 5h5.5A4.5 4.5 0 0 1 19 9.5v.8a4.5 4.5 0 0 1-4.5 4.5H10l-3.5 2.7v-3A4.5 4.5 0 0 1 4.5 10.3v-.8Z"/><circle cx="9.2" cy="9.9" r="1.2" class="ic-fill"/><circle cx="13" cy="9.9" r="1.2" class="ic-fill"/><path d="M13 20.7a4.5 4.5 0 0 1 4.5-4.5h5A4.5 4.5 0 0 1 27 20.7v.8a4.5 4.5 0 0 1-1.8 3.6v2.7l-3.7-2.8h-4A4.5 4.5 0 0 1 13 21.5v-.8Z" class="ic-accent"/><circle cx="19" cy="20.8" r="1.2" class="ic-fill"/><circle cx="22.8" cy="20.8" r="1.2" class="ic-fill"/></svg>Передано организатору</span>
+    </div></div>
+      </article></div>
+      </div>
+    </section>
+    <section class="section pilot" id="case" aria-labelledby="pilot-title">
+      <div class="container pilot-grid">
+        <div class="pilot-copy">
+          <p class="kicker kicker--light">Кейс пилота</p>
+          <h2 id="pilot-title">Первый пилот — без сбоев</h2>
+          <p class="pilot-text">На бизнес-форуме во Владивостоке Meevi отвечал участникам в Telegram. Пилот показал, что бот справляется с потоком вопросов без сбоев.</p>
+          <div class="pilot-tags"><span class="case-tag-pill">Telegram</span><span class="case-tag-pill">ИИ</span><span class="case-tag-pill">Владивосток</span></div>
+        </div>
+        <aside class="case-card" aria-label="Отчёт о пилоте">
+          <div class="case-card-head"><span class="case-card-title">Отчёт о пилоте</span><span class="case-card-city"><svg class="icon icon--pin" width="32" height="32" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M16 29s9-7.7 9-15.2A9 9 0 1 0 7 13.8C7 21.3 16 29 16 29Z"/><circle cx="16" cy="13.8" r="3.1" class="ic-accent"/></svg>Владивосток</span></div>
+          <p class="case-event">Бизнес-форум</p>
+          <div class="case-stats"><div class="case-stat"><span class="case-value">≈40</span><span class="case-stat-text"><span class="case-label">участников</span><span class="case-sub">пользователей бота</span></span></div><div class="case-stat"><span class="case-value">90</span><span class="case-stat-text"><span class="case-label">запросов</span><span class="case-sub">обработано</span></span></div><div class="case-stat"><span class="case-value">0</span><span class="case-stat-text"><span class="case-label">сбоев</span><span class="case-sub">за время пилота</span></span></div></div>
+          <p class="case-card-note">Пилот прошёл штатно: 90 запросов, 0 сбоев.</p>
+        </aside>
+      </div>
+    </section>
+    <section class="section pricing" id="pricing" aria-labelledby="pricing-title">
+      <div class="container">
+        <div class="section-head section-head--split">
+          <div><p class="kicker">Тарифы</p><h2 id="pricing-title">Подберём формат под ваше мероприятие</h2></div>
+          <p class="section-lead">Стоимость зависит от программы, числа участников и объёма рассылок. Цены пришлём после короткого разговора.</p>
+        </div>
+        <div class="plans"><article class="plan-card">
+        
+        <h3 class="plan-name">Старт</h3>
+        <p class="plan-tagline">Для одного камерного мероприятия</p>
+        <p class="plan-price">Цена по запросу</p>
+        <ul class="plan-features"><li><svg class="icon icon--check" width="32" height="32" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M6.5 17.2 13 23.5 25.8 8.8"/></svg><span>Бот в Telegram с программой и FAQ</span></li><li><svg class="icon icon--check" width="32" height="32" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M6.5 17.2 13 23.5 25.8 8.8"/></svg><span>Ответы участникам 24/7</span></li><li><svg class="icon icon--check" width="32" height="32" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M6.5 17.2 13 23.5 25.8 8.8"/></svg><span>Передача сложных вопросов организатору</span></li><li><svg class="icon icon--check" width="32" height="32" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M6.5 17.2 13 23.5 25.8 8.8"/></svg><span>Базовая статистика вопросов</span></li></ul>
+        <a class="btn btn--outline btn--full js-plan" href="#apply" data-plan="start" data-plan-label="Старт" aria-label="Узнать цену тарифа «Старт»">Узнать цену <svg class="icon icon--arrow" width="32" height="32" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 16h20M17.5 7.5 26 16l-8.5 8.5"/></svg></a>
+      </article><article class="plan-card plan-card--featured">
+        <span class="plan-badge">Для больших событий</span>
+        <h3 class="plan-name">Форум</h3>
+        <p class="plan-tagline">Для конференции или крупного форума</p>
+        <p class="plan-price">Цена по запросу</p>
+        <ul class="plan-features"><li><svg class="icon icon--check" width="32" height="32" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M6.5 17.2 13 23.5 25.8 8.8"/></svg><span>Всё из тарифа «Старт»</span></li><li><svg class="icon icon--check" width="32" height="32" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M6.5 17.2 13 23.5 25.8 8.8"/></svg><span>Напоминания о событиях программы</span></li><li><svg class="icon icon--check" width="32" height="32" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M6.5 17.2 13 23.5 25.8 8.8"/></svg><span>Рассылки участникам</span></li><li><svg class="icon icon--check" width="32" height="32" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M6.5 17.2 13 23.5 25.8 8.8"/></svg><span>Подробный отчёт по вопросам</span></li></ul>
+        <a class="btn btn--primary btn--full js-plan" href="#apply" data-plan="forum" data-plan-label="Форум" aria-label="Узнать цену тарифа «Форум»">Узнать цену <svg class="icon icon--arrow" width="32" height="32" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 16h20M17.5 7.5 26 16l-8.5 8.5"/></svg></a>
+      </article><article class="plan-card">
+        
+        <h3 class="plan-name">Агентство</h3>
+        <p class="plan-tagline">Для event-агентств и серии мероприятий</p>
+        <p class="plan-price">Цена по запросу</p>
+        <ul class="plan-features"><li><svg class="icon icon--check" width="32" height="32" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M6.5 17.2 13 23.5 25.8 8.8"/></svg><span>Всё из тарифа «Форум»</span></li><li><svg class="icon icon--check" width="32" height="32" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M6.5 17.2 13 23.5 25.8 8.8"/></svg><span>Подключение нескольких мероприятий</span></li><li><svg class="icon icon--check" width="32" height="32" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M6.5 17.2 13 23.5 25.8 8.8"/></svg><span>Настройка тона и сценариев под заказчика</span></li><li><svg class="icon icon--check" width="32" height="32" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M6.5 17.2 13 23.5 25.8 8.8"/></svg><span>Приоритетная поддержка при запуске</span></li></ul>
+        <a class="btn btn--outline btn--full js-plan" href="#apply" data-plan="agency" data-plan-label="Агентство" aria-label="Узнать цену тарифа «Агентство»">Узнать цену <svg class="icon icon--arrow" width="32" height="32" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 16h20M17.5 7.5 26 16l-8.5 8.5"/></svg></a>
+      </article></div>
+        <p class="pricing-note">Нужен нестандартный формат? Опишите задачу в заявке — предложим решение.</p>
+      </div>
+    </section>
+    <section class="section faq" id="faq" aria-labelledby="faq-title">
+      <div class="container faq-grid">
+        <div class="faq-intro">
+          <p class="kicker">Вопросы</p>
+          <h2 id="faq-title">Частые вопросы организаторов</h2>
+          <p class="section-lead">Не нашли ответ? Напишите нам в Telegram или на почту — ответим лично.</p>
+          <div class="faq-contacts">
+            <a class="contact-link" href="https://t.me/meevi_support" target="_blank" rel="noopener noreferrer"><svg class="icon icon--telegram" width="32" height="32" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M27.8 5.2 3.6 14.5l8.3 3.2 3.2 8.2 4.4-5 5.6 4.2 2.7-19.9Z"/><path d="M11.9 17.7 27.8 5.2l-8.3 15.7"/></svg><span>@meevi_support</span></a>
+            <a class="contact-link" href="mailto:hello@meevi.example"><svg class="icon icon--mail" width="32" height="32" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="3.5" y="7" width="25" height="18" rx="5.5"/><path d="M5.8 10.6 16 18l10.2-7.4"/><circle cx="24.8" cy="10.2" r="2.3" class="ic-accent"/></svg><span>hello@meevi.example</span></a>
+          </div>
+        </div>
+        <div class="faq-list"><details class="faq-item" open>
+        <summary class="faq-q"><span>Что такое Meevi?</span><span class="faq-icon" aria-hidden="true"><svg class="icon icon--plus" width="32" height="32" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M16 6.5v19M6.5 16h19"/></svg></span></summary>
+        <div class="faq-a"><p>Meevi — Telegram-бот с ИИ, который отвечает участникам мероприятия на вопросы о программе, площадке, правилах и многом другом. Он работает по материалам, которые вы загрузили, и передаёт сложные вопросы организатору.</p></div>
+      </details><details class="faq-item">
+        <summary class="faq-q"><span>Нужно ли участникам что-то устанавливать?</span><span class="faq-icon" aria-hidden="true"><svg class="icon icon--plus" width="32" height="32" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M16 6.5v19M6.5 16h19"/></svg></span></summary>
+        <div class="faq-a"><p>Нет. Всё происходит в Telegram: участник открывает бота по ссылке или QR-коду и сразу может задавать вопросы.</p></div>
+      </details><details class="faq-item">
+        <summary class="faq-q"><span>Откуда бот берёт ответы?</span><span class="faq-icon" aria-hidden="true"><svg class="icon icon--plus" width="32" height="32" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M16 6.5v19M6.5 16h19"/></svg></span></summary>
+        <div class="faq-a"><p>Из программы, FAQ и других материалов, которые вы передали перед запуском. Meevi не использует случайные источники и отвечает в рамках вашего мероприятия.</p></div>
+      </details><details class="faq-item">
+        <summary class="faq-q"><span>Что будет, если бот не знает ответа?</span><span class="faq-icon" aria-hidden="true"><svg class="icon icon--plus" width="32" height="32" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M16 6.5v19M6.5 16h19"/></svg></span></summary>
+        <div class="faq-a"><p>Он не станет придумывать. Такой вопрос вместе с контекстом диалога уйдёт организатору, а участник получит понятное сообщение, что вопрос передан команде.</p></div>
+      </details><details class="faq-item">
+        <summary class="faq-q"><span>Можно ли изменить программу после запуска?</span><span class="faq-icon" aria-hidden="true"><svg class="icon icon--plus" width="32" height="32" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M16 6.5v19M6.5 16h19"/></svg></span></summary>
+        <div class="faq-a"><p>Да. Вы обновляете материалы, и бот начинает отвечать по новой версии программы.</p></div>
+      </details><details class="faq-item">
+        <summary class="faq-q"><span>Сколько занимает подключение?</span><span class="faq-icon" aria-hidden="true"><svg class="icon icon--plus" width="32" height="32" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M16 6.5v19M6.5 16h19"/></svg></span></summary>
+        <div class="faq-a"><p>Зависит от объёма программы и FAQ. После заявки мы уточним детали, согласуем сроки и настроим бота к нужной дате.</p></div>
+      </details><details class="faq-item">
+        <summary class="faq-q"><span>Что с безопасностью данных?</span><span class="faq-icon" aria-hidden="true"><svg class="icon icon--plus" width="32" height="32" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M16 6.5v19M6.5 16h19"/></svg></span></summary>
+        <div class="faq-a"><p>Для работы бота не нужны доступы к вашим закрытым системам. Мы обрабатываем только данные, которые вы и участники передаёте для работы сервиса, и не используем их сверх заявленных целей. Подробнее — в политике обработки персональных данных.</p></div>
+      </details></div>
+      </div>
+    </section>
+    <section class="section apply" id="apply" aria-labelledby="apply-title">
+      <div class="apply-grid-bg" aria-hidden="true"></div>
+      <div class="container apply-grid">
+        <div class="apply-copy">
+          <p class="kicker kicker--light">Заявка</p>
+          <h2 id="apply-title">Расскажите о мероприятии — покажем Meevi в деле</h2>
+          <p class="apply-lead">Оставьте контакты. Свяжемся в течение дня, уточним детали и подготовим демо по вашей программе.</p>
+          <ol class="apply-points"><li><span class="apply-point-num" aria-hidden="true">1</span><span>Свяжемся в течение дня и уточним задачу.</span></li><li><span class="apply-point-num" aria-hidden="true">2</span><span>Покажем демо на материалах вашего мероприятия.</span></li><li><span class="apply-point-num" aria-hidden="true">3</span><span>Поможем выбрать тариф под масштаб.</span></li></ol>
+          <div class="apply-contacts">
+            <p class="apply-contacts-label">Или напишите нам напрямую:</p>
+            <div class="apply-contact-links">
+              <a class="contact-link contact-link--light" href="https://t.me/meevi_support" target="_blank" rel="noopener noreferrer"><svg class="icon icon--telegram" width="32" height="32" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M27.8 5.2 3.6 14.5l8.3 3.2 3.2 8.2 4.4-5 5.6 4.2 2.7-19.9Z"/><path d="M11.9 17.7 27.8 5.2l-8.3 15.7"/></svg><span>@meevi_support</span></a>
+              <a class="contact-link contact-link--light" href="mailto:hello@meevi.example"><svg class="icon icon--mail" width="32" height="32" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="3.5" y="7" width="25" height="18" rx="5.5"/><path d="M5.8 10.6 16 18l10.2-7.4"/><circle cx="24.8" cy="10.2" r="2.3" class="ic-accent"/></svg><span>hello@meevi.example</span></a>
+            </div>
+          </div>
+        </div>
+        <div class="form-card">
+          <div class="plan-note" id="plan-note" hidden>
+            <span class="plan-note-text"><span>Выбран тариф:</span> <strong id="plan-note-name"></strong></span>
+            <button class="plan-reset" type="button" id="plan-reset" aria-label="Убрать выбранный тариф"><svg class="icon icon--close" width="32" height="32" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M7.5 7.5l17 17M24.5 7.5l-17 17"/></svg></button>
+          </div>
+          <form class="apply-form" id="apply-form" data-config="{&quot;errors&quot;:{&quot;name&quot;:&quot;Укажите имя — минимум 2 символа.&quot;,&quot;company&quot;:&quot;Укажите компанию или название мероприятия.&quot;,&quot;contact&quot;:&quot;Оставьте телефон или ник в Telegram для связи.&quot;,&quot;contactFormat&quot;:&quot;Проверьте формат: телефон от 10 цифр или ник вида @username.&quot;,&quot;date&quot;:&quot;Выберите дату мероприятия.&quot;,&quot;datePast&quot;:&quot;Дата уже прошла — выберите будущую.&quot;,&quot;scale&quot;:&quot;Выберите масштаб мероприятия.&quot;,&quot;consent&quot;:&quot;Отметьте согласие на обработку персональных данных.&quot;,&quot;network&quot;:&quot;Не удалось отправить заявку. Проверьте соединение и попробуйте ещё раз — данные в форме сохранены.&quot;,&quot;server&quot;:&quot;Сервис временно недоступен. Попробуйте ещё раз чуть позже — данные в форме сохранены.&quot;,&quot;rate&quot;:&quot;Слишком много заявок подряд. Попробуйте ещё раз через несколько минут — данные в форме сохранены.&quot;,&quot;validation&quot;:&quot;Проверьте выделенные поля — данные в форме сохранены.&quot;},&quot;sending&quot;:&quot;Отправляем…&quot;,&quot;submit&quot;:&quot;Отправить заявку&quot;}" novalidate>
+            <input type="hidden" name="plan" id="plan-input" value="">
+            <div class="hp-field" aria-hidden="true">
+              <label for="hp-website">Website</label>
+              <input id="hp-website" name="website" type="text" tabindex="-1" autocomplete="off">
+            </div>
+            <div class="form-row"><div class="field">
+      <label for="f-name">Ваше имя <span class="req" aria-hidden="true">*</span></label>
+      <input id="f-name" name="name" type="text" placeholder="Как к вам обращаться" autocomplete="name" maxlength="80" required aria-describedby="err-name">
+      <p class="field-error" id="err-name" hidden></p>
+    </div><div class="field">
+      <label for="f-company">Компания или мероприятие <span class="req" aria-hidden="true">*</span></label>
+      <input id="f-company" name="company" type="text" placeholder="Организация или событие" autocomplete="organization" maxlength="120" required aria-describedby="err-company">
+      <p class="field-error" id="err-company" hidden></p>
+    </div></div>
+            <div class="form-row"><div class="field">
+      <label for="f-contact">Телефон или Telegram <span class="req" aria-hidden="true">*</span></label>
+      <input id="f-contact" name="contact" type="text" inputmode="tel" placeholder="Телефон или @username" autocomplete="tel" maxlength="120" required aria-describedby="err-contact">
+      <p class="field-error" id="err-contact" hidden></p>
+    </div><div class="field">
+      <label for="f-date">Дата мероприятия <span class="req" aria-hidden="true">*</span></label>
+      <input id="f-date" name="date" type="date" placeholder="" autocomplete="off" required aria-describedby="err-date">
+      <p class="field-error" id="err-date" hidden></p>
+    </div></div>
+            <div class="field">
+              <label for="f-scale">Масштаб мероприятия <span class="req" aria-hidden="true">*</span></label>
+              <div class="select-wrap">
+                <select id="f-scale" name="scale" required aria-describedby="err-scale">
+                  <option value="">Выберите вариант</option>
+                  <option value="up_to_100">до 100 участников</option><option value="100_300">100–300 участников</option><option value="300_1000">300–1000 участников</option><option value="over_1000">больше 1000 участников</option><option value="unknown">Пока не знаю</option>
+                </select>
+              </div>
+              <p class="field-error" id="err-scale" hidden></p>
+            </div>
+            <div class="field field--consent">
+              <label class="check">
+                <input type="checkbox" id="f-consent" name="consent" required aria-describedby="err-consent">
+                <span class="check-box" aria-hidden="true"><svg class="icon icon--check" width="32" height="32" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M6.5 17.2 13 23.5 25.8 8.8"/></svg></span>
+                <span class="check-text">Даю согласие на обработку персональных данных в соответствии с <a href="/privacy.html">политикой обработки персональных данных</a>.</span>
+              </label>
+              <p class="field-error" id="err-consent" hidden></p>
+            </div>
+            <p class="form-status" id="form-status" role="alert" hidden></p>
+            <button class="btn btn--primary btn--lg btn--full form-submit" id="form-submit" type="submit">Отправить заявку <svg class="icon icon--arrow" width="32" height="32" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 16h20M17.5 7.5 26 16l-8.5 8.5"/></svg></button>
+            <p class="form-note">Поля со звёздочкой обязательны. Мы используем контакты только для ответа на заявку.</p>
+          </form>
+          <div class="form-success" id="form-success" hidden tabindex="-1">
+            <span class="success-icon" aria-hidden="true"><svg class="icon icon--check" width="32" height="32" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M6.5 17.2 13 23.5 25.8 8.8"/></svg></span>
+            <h3 class="success-title" id="success-title">Спасибо, свяжемся в течение дня</h3>
+            <p class="success-text">Заявка отправлена. Мы напишем или позвоним по указанному контакту.</p>
+            <button class="btn btn--outline" id="form-again" type="button">Отправить ещё одну заявку</button>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="partners" id="support" aria-labelledby="partners-title">
+      <div class="container">
+        <div class="partners-card">
+          <p class="kicker">Поддержка</p>
+          <h2 id="partners-title">Проект при поддержке</h2>
+          <div class="partner-logos">
+            <a class="partner-logo partner-logo--fund" href="https://fasie.ru/" target="_blank" rel="noopener noreferrer" aria-label="Фонд содействия инновациям">
+              <img src="/assets/img/fund-logo.png" width="376" height="211" alt="Фонд содействия инновациям" loading="lazy">
+            </a>
+            <span class="partner-sep" aria-hidden="true"></span>
+            <a class="partner-logo partner-logo--platform" href="https://univertechpred.ru/" target="_blank" rel="noopener noreferrer" aria-label="Платформа университетского технологического предпринимательства">
+              <img src="/assets/img/platform-logo.svg" width="384" height="298" alt="" loading="lazy">
+              <span class="partner-platform-name">Платформа университетского технологического предпринимательства</span>
+            </a>
+          </div>
+          <p class="partner-text" lang="ru">Проект реализован при поддержке Фонда содействия инновациям в рамках программы «Студенческий стартап» мероприятия «Платформа университетского технологического предпринимательства» федерального проекта «Технологии».</p>
+          
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <a class="brand brand--footer" href="/" aria-label="Meevi"><svg class="brand-mark brand-mark--header" width="40" height="40" viewBox="0 0 40 40" fill="none" aria-hidden="true" focusable="false">
+  <rect width="40" height="40" rx="13" fill="#FFDD57"/>
+  <path d="M10.5 17.2c0-5 3.7-8.7 8.6-8.7h2.4c4.9 0 8.5 3.6 8.5 8.6v2.1c0 4.9-3.7 8.6-8.5 8.6h-3.2l-5 3.6c-.9.7-2.2 0-2.2-1.2v-3.4c-.4-1.3-.6-2.7-.6-4.1v-5.5Z" fill="#1F47F5"/>
+  <circle cx="16.6" cy="18.8" r="1.9" fill="#fff"/>
+  <circle cx="23.6" cy="18.8" r="1.9" fill="#fff"/>
+  <circle cx="30.7" cy="10.2" r="4.3" fill="#FF6B3D" stroke="#FFDD57" stroke-width="2"/>
+</svg><span class="brand-word">meevi</span></a>
+        <p class="footer-desc">Telegram-бот с ИИ, который отвечает участникам мероприятий вместо организатора.</p>
+      </div>
+      <nav class="footer-col" aria-label="Разделы">
+        <h2 class="footer-title">Разделы</h2>
+        <ul class="footer-list"><li><a class="footer-link" href="#features">Возможности</a></li><li><a class="footer-link" href="#how">Как работает</a></li><li><a class="footer-link" href="#case">Кейс</a></li><li><a class="footer-link" href="#pricing">Тарифы</a></li><li><a class="footer-link" href="#faq">Вопросы</a></li></ul>
+      </nav>
+      <div class="footer-col">
+        <h2 class="footer-title">Контакты</h2>
+        <ul class="footer-list">
+          <li><a class="footer-link" href="mailto:hello@meevi.example"><svg class="icon icon--mail" width="32" height="32" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="3.5" y="7" width="25" height="18" rx="5.5"/><path d="M5.8 10.6 16 18l10.2-7.4"/><circle cx="24.8" cy="10.2" r="2.3" class="ic-accent"/></svg><span>hello@meevi.example</span></a></li>
+          <li><a class="footer-link" href="https://t.me/meevi_support" target="_blank" rel="noopener noreferrer"><svg class="icon icon--telegram" width="32" height="32" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M27.8 5.2 3.6 14.5l8.3 3.2 3.2 8.2 4.4-5 5.6 4.2 2.7-19.9Z"/><path d="M11.9 17.7 27.8 5.2l-8.3 15.7"/></svg><span>@meevi_support</span></a></li>
+          <li><span class="footer-text"><svg class="icon icon--pin" width="32" height="32" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M16 29s9-7.7 9-15.2A9 9 0 1 0 7 13.8C7 21.3 16 29 16 29Z"/><circle cx="16" cy="13.8" r="3.1" class="ic-accent"/></svg><span>Владивосток, Россия</span></span></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h2 class="footer-title">Документы</h2>
+        <ul class="footer-list">
+          <li><a class="footer-link" href="/privacy.html">Политика обработки персональных данных</a></li>
+          <li><a class="footer-link" href="#apply">Оставить заявку</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="container footer-legal">
+      <p>© 2026 ООО «Миви». Все права защищены.</p>
+      <p>ИНН 0000000000 · ОГРН 0000000000000</p>
+    </div>
+    <div class="footer-word" aria-hidden="true">meevi</div>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,13 @@
+# Секреты и локальное окружение
+.env
+.venv/
+.tmp/
+.pytest_cache/
+__pycache__/
+*.pyc
+
+# Локальные артефакты
+pip-debug.log
+node_modules/
+.DS_Store
+Thumbs.db
